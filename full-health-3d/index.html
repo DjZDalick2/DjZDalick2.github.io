@@ -16,15 +16,15 @@
   <meta property="og:image" content="https://derekzhu-jewelry.netlify.app/panther.jpg">
   <meta property="og:image:alt" content="A gold panther with emerald eyes resting on a ruby pixel heart">
   <meta name="twitter:card" content="summary_large_image">
+  <noscript><meta http-equiv="refresh" content="0; url=https://derekzhu-jewelry.netlify.app/"></noscript>
   <style>
     html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#300812;color:#f2d1a0}
     body{display:grid;place-items:center;font:16px system-ui,sans-serif}
-    iframe{display:block;position:fixed;inset:0;width:100%;height:100%;border:none}
     a{color:inherit}
   </style>
 </head>
 <body>
-  <noscript><a href="https://derekzhu-jewelry.netlify.app/">Open the jewelry collection</a></noscript>
+  <a href="https://derekzhu-jewelry.netlify.app/">Open Minecraft × Cartier</a>
   <script>
     const url = new URL('https://derekzhu-jewelry.netlify.app/');
     const options = new URLSearchParams(location.search);
@@ -32,12 +32,7 @@
       const value = options.get(key);
       if (value && /^[a-z]+$/.test(value)) url.searchParams.set(key, value);
     }
-    url.searchParams.set('layout', 'full');
-    const viewer = document.createElement('iframe');
-    viewer.title = 'Minecraft × Cartier · Interactive 3D jewelry by Derek Zhu';
-    viewer.referrerPolicy = 'no-referrer';
-    viewer.src = url.href;
-    document.body.append(viewer);
+    location.replace(url.href);
   </script>
 </body>
 </html>
