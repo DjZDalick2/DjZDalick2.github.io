@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#300812">
+  <title>Minecraft × Cartier · Unofficial concept</title>
+  <meta name="description" content="Explore Derek Zhu’s interactive 3D jewelry concept in Gold and Wither Gold.">
+  <link rel="canonical" href="https://djzdalick2.github.io/full-health-3d/">
+  <link rel="preconnect" href="https://derekzhu-jewelry.netlify.app/">
+  <link rel="icon" type="image/svg+xml" href="https://derekzhu-jewelry.netlify.app/heart.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://djzdalick2.github.io/full-health-3d/">
+  <meta property="og:title" content="Minecraft × Cartier · Unofficial concept">
+  <meta property="og:description" content="A ruby pixel heart, a pavé panther and a hidden pair of emeralds. Explore the collection in 3D.">
+  <meta property="og:image" content="https://derekzhu-jewelry.netlify.app/panther.jpg">
+  <meta property="og:image:alt" content="A gold panther with emerald eyes resting on a ruby pixel heart">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#300812;color:#f2d1a0}
+    body{display:grid;place-items:center;font:16px system-ui,sans-serif}
+    iframe{display:block;position:fixed;inset:0;width:100%;height:100%;border:none}
+    a{color:inherit}
+  </style>
+</head>
+<body>
+  <noscript><a href="https://derekzhu-jewelry.netlify.app/">Open the jewelry collection</a></noscript>
+  <script>
+    const url = new URL('https://derekzhu-jewelry.netlify.app/');
+    const options = new URLSearchParams(location.search);
+    for (const key of ['view', 'finish', 'light']) {
+      const value = options.get(key);
+      if (value && /^[a-z]+$/.test(value)) url.searchParams.set(key, value);
+    }
+    url.searchParams.set('layout', 'full');
+    const viewer = document.createElement('iframe');
+    viewer.title = 'Minecraft × Cartier · Interactive 3D jewelry by Derek Zhu';
+    viewer.referrerPolicy = 'no-referrer';
+    viewer.src = url.href;
+    document.body.append(viewer);
+  </script>
+</body>
+</html>
